@@ -73,6 +73,15 @@
         api_host: 'https://us.i.posthog.com',
         defaults: '2026-08-30',
         person_profiles: 'identified_only',
+        /* link de teste de campanha (algum utm_* com "test", ex.: utm_source=teste):
+           marca o visitante como teste, e o filtro de tráfego interno do PostHog o tira dos relatórios */
+        loaded: function (ph) {
+          var p = new URLSearchParams(window.location.search);
+          var teste = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].some(function (k) {
+            return /test/i.test(p.get(k) || '');
+          });
+          if (teste) ph.setPersonProperties({ $internal_or_test_user: true });
+        },
       });
     }
   </script>
