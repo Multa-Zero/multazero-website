@@ -498,6 +498,32 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // Origem do tráfego: guarda os utm_*, o fbclid e o gclid da chegada por 30 dias (vale o último clique).
+  // Mesma chave e formato da /lp, que está no mesmo domínio: quem chega pela /lp e depois preenche aqui
+  // leva a origem junto.
+  const CLIQUES = ['fbclid', 'gclid', 'gbraid', 'wbraid'];
+  const trafego = (() => {
+    let t = {};
+    const agora = Date.now();
+    try {
+      const salvo = JSON.parse(localStorage.getItem('mz_trafego') || 'null');
+      if (salvo && agora - salvo.em < 30 * 864e5) t = salvo.dados || {};
+    } catch { /* navegador sem armazenamento: segue só com o que está no endereço */ }
+    try {
+      const novo = {};
+      let achou = false;
+      new URLSearchParams(window.location.search).forEach((v, k) => {
+        k = k.toLowerCase();
+        if (v && (k.startsWith('utm_') || CLIQUES.includes(k))) { novo[k] = v; achou = true; }
+      });
+      if (achou) {
+        t = novo;
+        localStorage.setItem('mz_trafego', JSON.stringify({ em: agora, dados: t }));
+      }
+    } catch { /* idem */ }
+    return t;
+  })();
+
   // 6. Contact Form → Webhook
   const contactForm = document.getElementById('contact-form');
   if (contactForm) {
@@ -519,6 +545,16 @@ document.addEventListener('DOMContentLoaded', () => {
         frota_tamanho: formData.get('frota_tamanho'),
         origem: window.location.href,
         data_envio: new Date().toISOString(),
+        // origem do tráfego: chaves fixas (vazias quando não houver), as mesmas que a /lp envia
+        utm_source: '',
+        utm_medium: '',
+        utm_campaign: '',
+        utm_term: '',
+        utm_content: '',
+        fbclid: '',
+        gclid: '',
+        ...trafego,
+        referrer: document.referrer || '',
       };
 
       // Loading state
@@ -533,6 +569,14 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+        // Lead no Analytics, na mesma propriedade da /lp. O send_to é obrigatório: o container
+        // GTM-WSS9N2TZ não repassa eventos do gtag sem destino explícito.
+        try {
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', 'generate_lead', { send_to: 'G-T0CQL226PL', form_type: 'contato' });
+          }
+        } catch { /* medição nunca atrapalha o envio */ }
 
         // Success feedback
         submitBtn.textContent = '✓ Solicitação enviada!';

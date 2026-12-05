@@ -38,6 +38,13 @@ const jsonLdHtml = jsonLd && JSON.stringify(jsonLd).replace(/</g, '\\u003c');
     {jsonLdHtml && <script type="application/ld+json" set:html={jsonLdHtml} />}
     <link rel="icon" type="image/png" href={`${base}images/favicon-multazero-light.png`} />
     <meta name="generator" content={Astro.generator} />
+    <!-- Google tag: container GTM-WSS9N2TZ, que envia para o Analytics G-T0CQL226PL (o mesmo da /lp) -->
+    <script async is:inline src="https://www.googletagmanager.com/gtm.js?id=GTM-WSS9N2TZ"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag("js", new Date());
+    </script>
   </head>
   <body>
     <header class="blog-nav">
