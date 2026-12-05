@@ -10,4 +10,4 @@ O `CHANGELOG.md` é onde o time e os agentes veem o que mudou neste repositório
 
 ## Publicação
 
-Merge na `main` não publica o site: o workflow de deploy pula os passos de AWS enquanto o repositório não tiver os secrets `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY`, `AWS_REGION`, `S3_BUCKET` e `CF_DISTRIBUTION_ID`. Até lá, publicar com `scripts/deploy-s3.sh`. Na entrada do changelog, diga se a mudança já está no ar.
+Merge na `main` publica multazero.co em cerca de 2 minutos, pelo AWS Amplify (webhook do repositório). O workflow `.github/workflows/deploy.yml` só faz o build: os passos de S3 e CloudFront ficam pulados porque o repositório não tem os secrets da AWS.
