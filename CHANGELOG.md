@@ -3,6 +3,7 @@
 O que mudou no site (multazero.co e /blog), da mudança mais nova para a mais antiga. Regras e como publicar em `AGENTS.md`.
 
 ## 2026-12-05
+- PostHog: links com UTM de teste (algum `utm_*` com "test") marcam o visitante como teste, para o filtro de tráfego interno. [#4](https://github.com/Multa-Zero/multazero-website/pull/4)
 - PostHog em todas as páginas e no blog: análise de uso e gravação de sessão (campos digitados mascarados); o formulário de contato dispara `generate_lead` também no PostHog. [#3](https://github.com/Multa-Zero/multazero-website/pull/3)
 - Analytics (G-T0CQL226PL, o mesmo da /lp) em todas as páginas e no blog; o formulário de contato dispara `generate_lead` e envia UTMs, gclid, fbclid e referrer. [#1](https://github.com/Multa-Zero/multazero-website/pull/1)
 
