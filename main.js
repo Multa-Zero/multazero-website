@@ -576,6 +576,10 @@ document.addEventListener('DOMContentLoaded', () => {
           if (typeof window.gtag === 'function') {
             window.gtag('event', 'generate_lead', { send_to: 'G-T0CQL226PL', form_type: 'contato' });
           }
+          // Mesmo evento no PostHog, para filtrar as gravações de quem enviou ou não o formulário
+          if (window.posthog && typeof window.posthog.capture === 'function') {
+            window.posthog.capture('generate_lead', { form_type: 'contato' });
+          }
         } catch { /* medição nunca atrapalha o envio */ }
 
         // Success feedback
