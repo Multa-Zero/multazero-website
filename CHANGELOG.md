@@ -3,6 +3,7 @@
 O que mudou no site (multazero.co e /blog), da mudança mais nova para a mais antiga. Regras e como publicar em `AGENTS.md`.
 
 ## 2026-12-15
+- Planos na home e em /planos/ ganham a lista de benefícios: captura, indicação de condutor, recurso com IA e pagamento com desconto em Pequenas e Médias Frotas; API, telemetria e especialista em Grandes Frotas.
 - Planos por tamanho de frota na home e em /planos/: Pequenas Frotas (até 45 veículos, R$ 400,00 fixos por mês), Médias Frotas (46 a 100 veículos, R$ 7,50 por placa) e Grandes Frotas (acima de 100, sem preço, com um representante). Saem os planos Gestão e Gestão + Pagamentos e a tabela de funcionalidades; /planos/ ganha a tabela de preços. `llms.txt` atualizado.
 - Home volta a sair deste repositório, pelo Amplify, agora com o conteúdo e o visual da LP de campanhas; o rewrite de `/` para a Vercel sai. Formulário da home segue no webhook do site antigo (`foms-mz`). Volta a seção com os posts mais recentes do blog. Institucional, Planos, Termos, Privacidade e o blog ganham o mesmo visual.
 - A home de multazero.co passa a ser a LP (`Arven-Company/multazero-lp`, na Vercel), por um rewrite de `/` no Amplify. O `index.html` da raiz deixa de aparecer em `/`. Links do blog, Termos, Privacidade e Planos para seções da home apontam para as seções da LP (`#plataforma`, `#duvidas`, `#contato`).
