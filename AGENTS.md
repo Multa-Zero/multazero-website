@@ -11,3 +11,5 @@ O `CHANGELOG.md` é onde o time e os agentes veem o que mudou neste repositório
 ## Publicação
 
 Merge na `main` publica multazero.co em cerca de 2 minutos, pelo AWS Amplify (webhook do repositório). O workflow `.github/workflows/deploy.yml` só faz o build: os passos de S3 e CloudFront ficam pulados porque o repositório não tem os secrets da AWS.
+
+A home (`/`) não sai deste repositório desde 15/12/2026: o Amplify repassa `/` e `/lp` para a LP (`Arven-Company/multazero-lp`, na Vercel), e mudança na home se faz lá. O `index.html` da raiz fica só como versão anterior. Este repositório segue publicando o blog, `/institucional/`, `/planos/`, `/termos/`, `/privacidade/`, `robots.txt`, `sitemap.xml` e `llms.txt`.

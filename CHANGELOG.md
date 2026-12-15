@@ -2,6 +2,9 @@
 
 O que mudou no site (multazero.co e /blog), da mudança mais nova para a mais antiga. Regras e como publicar em `AGENTS.md`.
 
+## 2026-12-15
+- A home de multazero.co passa a ser a LP (`Arven-Company/multazero-lp`, na Vercel), por um rewrite de `/` no Amplify. O `index.html` da raiz deixa de aparecer em `/`. Links do blog, Termos, Privacidade e Planos para seções da home apontam para as seções da LP (`#plataforma`, `#duvidas`, `#contato`).
+
 ## 2026-12-05
 - PostHog: links com UTM de teste (algum `utm_*` com "test") marcam o visitante como teste, para o filtro de tráfego interno. [#4](https://github.com/Multa-Zero/multazero-website/pull/4)
 - PostHog em todas as páginas e no blog: análise de uso e gravação de sessão (campos digitados mascarados); o formulário de contato dispara `generate_lead` também no PostHog. [#3](https://github.com/Multa-Zero/multazero-website/pull/3)
