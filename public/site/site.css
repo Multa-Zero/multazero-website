@@ -301,3 +301,14 @@ footer{padding:64px 0 36px;font-size:14.5px;color:var(--mut)}
 .compara .sim{color:var(--b6)}.compara .nao{color:#A3ADC2}
 .compara .ic{vertical-align:middle}
 @media (max-width:767px){.compara{border-radius:20px;overflow-x:auto}.compara table{font-size:14px;min-width:520px}.compara th,.compara td{padding:12px 14px}}
+
+/* 3 planos por tamanho de frota */
+.planos.tres{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1160px}
+.preco span{margin-left:4px;font-size:15px;font-weight:600;letter-spacing:0;color:var(--mut)}
+.plano.ceu .preco span{color:#C9D8F5}
+.plano .faixa{margin:14px 0 24px;font-weight:600;color:var(--b8)}
+.plano.ceu .faixa{color:#8CD6FF}
+.nota-preco{max-width:760px;margin:28px auto 0;text-align:center;font-size:15px;color:var(--mut)}
+.compara.precos td:not(:first-child),.compara.precos th:not(:first-child){width:32%}
+.compara.precos td:first-child{font-weight:600;color:var(--ink)}
+@media (max-width:1080px){.planos.tres{grid-template-columns:minmax(0,1fr);max-width:520px}}

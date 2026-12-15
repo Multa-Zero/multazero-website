@@ -26,7 +26,7 @@ A MultaZero (razão social MULTAZERO SOLUCOES EM TECNOLOGIA PARA FROTAS LTDA, CN
 
 - [Página inicial](https://multazero.co/): visão geral do sistema, recursos com IA e perguntas frequentes
 - [Sobre a empresa](https://multazero.co/institucional/): a empresa e o time
-- [Planos e preços](https://multazero.co/planos/): plano Gestão e módulo Pagamentos; preço sob consulta, conforme o tamanho da frota
+- [Planos e preços](https://multazero.co/planos/): Pequenas Frotas (até 45 veículos, R$ 400,00 fixos por mês), Médias Frotas (46 a 100 veículos, R$ 7,50 por placa por mês) e Grandes Frotas (acima de 100 veículos, preço com um representante)
 - [Blog](https://multazero.co/blog/): artigos sobre gestão de multas, frotas e legislação de trânsito
 
 ## Contato
