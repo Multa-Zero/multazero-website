@@ -3,6 +3,7 @@
 O que mudou no site (multazero.co e /blog), da mudança mais nova para a mais antiga. Regras e como publicar em `AGENTS.md`.
 
 ## 2026-12-15
+- Planos (home e /planos/): faixa de veículos, botão e lista de benefícios na mesma altura nos 3 cards.
 - Planos (home e /planos/) sem as linhas "Valor fixo" e "Mensalidade = número de placas × R$ 7,50" e sem a frase de explicação dos preços; subtítulo de /planos/ encurtado.
 - Planos na home e em /planos/ ganham a lista de benefícios: captura, indicação de condutor, recurso com IA e pagamento com desconto em Pequenas e Médias Frotas; API, telemetria e especialista em Grandes Frotas.
 - Planos por tamanho de frota na home e em /planos/: Pequenas Frotas (até 45 veículos, R$ 400,00 fixos por mês), Médias Frotas (46 a 100 veículos, R$ 7,50 por placa) e Grandes Frotas (acima de 100, sem preço, com um representante). Saem os planos Gestão e Gestão + Pagamentos e a tabela de funcionalidades; /planos/ ganha a tabela de preços. `llms.txt` atualizado.
