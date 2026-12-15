@@ -4,42 +4,47 @@ import { getPosts } from '../lib/sanity.js';
 
 const base = import.meta.env.BASE_URL;
 const posts = await getPosts();
+// Com 1 ou 2 posts, centraliza os cards (mesma regra da home, ver .posts--N em /site/site.css)
+const gridClass = posts.length > 0 && posts.length < 3 ? `posts--${posts.length}` : '';
 ---
 
 <Base
   title="Blog · MultaZero"
   description="Gestão de frotas, multas e tecnologia — conteúdo prático para operações que querem menos burocracia."
 >
-  <section class="blog-container">
-    <div class="list-hero">
-      <h1 class="list-hero__title">Blog MultaZero</h1>
-      <p class="list-hero__subtitle">Gestão de frotas, multas e tecnologia — sem burocracia.</p>
+  <section class="topo ceu">
+    <svg class="arcos" aria-hidden="true"><use href="#arcos" /></svg>
+    <div class="wrap">
+      <span class="olho"><i></i>Blog</span>
+      <h1>Blog MultaZero</h1>
+      <p>Gestão de frotas, multas e tecnologia — sem burocracia.</p>
     </div>
+  </section>
 
-    {
-      posts.length > 0 ? (
-        <div class="post-grid">
-          {posts.map((p) => (
-            <a class="post-card" href={`${base}post/${p.slug}`}>
-              <img class="post-card__cover" src={p.cover} alt={p.title} loading="lazy" />
-              <div class="post-card__body">
-                <span class="tag-pill">{p.tag}</span>
-                <h2 class="post-card__title">{p.title}</h2>
-                <p class="post-card__excerpt">{p.excerpt}</p>
-                <span class="post-card__meta">
-                  {p.author.name} · {p.dateLabel} · {p.readingTime}
-                </span>
-              </div>
-            </a>
-          ))}
-        </div>
-      ) : (
-        <p
-          style="text-align:center;color:var(--text-secondary);padding:48px 0 80px;font-size:18px;"
-        >
-          Em breve, novos artigos por aqui.
-        </p>
-      )
-    }
+  <section class="sec">
+    <div class="wrap">
+      {/* Sem .rv: o lp.js só revela quando 8% do elemento aparece, e a grade com todos os posts é alta demais para isso no celular */}
+      <div class:list={['posts', gridClass]}>
+        {
+          posts.length > 0 ? (
+            posts.map((p) => (
+              <a class="post" href={`${base}post/${p.slug}`}>
+                <img class="post-capa" src={p.cover} alt={p.title} loading="lazy" />
+                <div class="post-txt">
+                  <span class="post-tag">{p.tag}</span>
+                  <h2>{p.title}</h2>
+                  <p>{p.excerpt}</p>
+                  <span class="post-meta">
+                    {p.author.name} · {p.dateLabel} · {p.readingTime}
+                  </span>
+                </div>
+              </a>
+            ))
+          ) : (
+            <p class="vazio">Em breve, novos artigos por aqui.</p>
+          )
+        }
+      </div>
+    </div>
   </section>
 </Base>
