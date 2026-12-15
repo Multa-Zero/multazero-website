@@ -126,6 +126,15 @@
         : d.length > 6 ? d.replace(/(\d{2})(\d{4})(\d{0,4})/, '($1) $2-$3')
         : d.length > 2 ? d.replace(/(\d{2})(\d{0,5})/, '($1) $2') : d;
     });
+    /* CNPJ com a mesma máscara do formulário antigo do site: 00.000.000/0000-00 */
+    var cnpj = form.querySelector('input[name="cnpj"]');
+    if (cnpj) cnpj.addEventListener('input', function () {
+      cnpj.value = cnpj.value.replace(/\D/g, '').slice(0, 14)
+        .replace(/^(\d{2})(\d)/, '$1.$2')
+        .replace(/^(\d{2})\.(\d{3})(\d)/, '$1.$2.$3')
+        .replace(/\.(\d{3})(\d)/, '.$1/$2')
+        .replace(/(\d{4})(\d)/, '$1-$2');
+    });
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       /* tudo o que foi preenchido, mais "tipo" para a automação separar */

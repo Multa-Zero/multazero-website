@@ -3,6 +3,7 @@
 O que mudou no site (multazero.co e /blog), da mudança mais nova para a mais antiga. Regras e como publicar em `AGENTS.md`.
 
 ## 2026-12-15
+- Formulários da home, /institucional/ e /planos/ voltam a ter CNPJ (com máscara) e Setor, com os mesmos nomes e opções do formulário antigo.
 - Planos (home e /planos/): faixa de veículos, botão e lista de benefícios na mesma altura nos 3 cards.
 - Planos (home e /planos/) sem as linhas "Valor fixo" e "Mensalidade = número de placas × R$ 7,50" e sem a frase de explicação dos preços; subtítulo de /planos/ encurtado.
 - Planos na home e em /planos/ ganham a lista de benefícios: captura, indicação de condutor, recurso com IA e pagamento com desconto em Pequenas e Médias Frotas; API, telemetria e especialista em Grandes Frotas.
