@@ -405,7 +405,15 @@ fbq('track', 'PageView');
         <label class="full">Nome completo<input name="nome" autocomplete="name" required></label>
         <label class="full">E-mail corporativo<input name="email" type="email" autocomplete="email" required></label>
         <label>Telefone<input name="telefone" type="tel" inputmode="tel" autocomplete="tel" maxlength="15" required></label>
+        <label>CNPJ<input name="cnpj" inputmode="numeric" maxlength="18" required></label>
         <label>Empresa<input name="empresa" autocomplete="organization" required></label>
+        <label>Setor
+          <select name="setor" required>
+            <option value="">Selecione</option><option value="transporte-cargas">Transporte de cargas</option><option value="logistica">Logística</option>
+            <option value="distribuicao">Distribuição</option><option value="locacao-veiculos">Locação de veículos</option><option value="passageiros">Transporte de passageiros</option>
+            <option value="construcao">Construção</option><option value="agronegocio">Agronegócio</option><option value="servicos">Serviços</option><option value="outro">Outro</option>
+          </select>
+        </label>
         <label class="full">Tamanho da frota
           <select name="frota_tamanho" required>
             <option value="">Selecione</option><option value="1-50">1 a 50 veículos</option><option value="51-100">51 a 100 veículos</option>
