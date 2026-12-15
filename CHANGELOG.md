@@ -3,6 +3,7 @@
 O que mudou no site (multazero.co e /blog), da mudança mais nova para a mais antiga. Regras e como publicar em `AGENTS.md`.
 
 ## 2026-12-15
+- Home volta a sair deste repositório, pelo Amplify, agora com o conteúdo e o visual da LP de campanhas; o rewrite de `/` para a Vercel sai. Formulário da home segue no webhook do site antigo (`foms-mz`). Volta a seção com os posts mais recentes do blog. Institucional, Planos, Termos, Privacidade e o blog ganham o mesmo visual.
 - A home de multazero.co passa a ser a LP (`Arven-Company/multazero-lp`, na Vercel), por um rewrite de `/` no Amplify. O `index.html` da raiz deixa de aparecer em `/`. Links do blog, Termos, Privacidade e Planos para seções da home apontam para as seções da LP (`#plataforma`, `#duvidas`, `#contato`).
 
 ## 2026-12-05

@@ -1,5 +1,6 @@
 ---
-import '../styles/multazero.css';
+// O visual vem de /site/site.css (o mesmo da home e das páginas internas, servido pelo site
+// no mesmo domínio). blog.css só acrescenta o que é do blog e vem depois dele no <head>.
 import '../styles/blog.css';
 
 const base = import.meta.env.BASE_URL; // '/blog/'
@@ -11,6 +12,8 @@ const {
   image = `${site}/truckoptmizedfinalv3.jpg`,
   type = 'website',
   jsonLd,
+  // Página sem herói escuro (post): header já sólido, sem trocar ao rolar
+  solidNav = false,
 } = Astro.props;
 
 // Com barra no fim: é a URL final que o CloudFront entrega (sem ela há um 301)
@@ -37,6 +40,10 @@ const jsonLdHtml = jsonLd && JSON.stringify(jsonLd).replace(/</g, '\\u003c');
     <meta name="twitter:card" content="summary_large_image" />
     {jsonLdHtml && <script type="application/ld+json" set:html={jsonLdHtml} />}
     <link rel="icon" type="image/png" href={`${base}images/favicon-multazero-light.png`} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" />
+    <link rel="stylesheet" href="/site/site.css" />
     <meta name="generator" content={Astro.generator} />
     <!-- Google tag: container GTM-WSS9N2TZ, que envia para o Analytics G-T0CQL226PL (o mesmo da /lp) -->
     <script async is:inline src="https://www.googletagmanager.com/gtm.js?id=GTM-WSS9N2TZ"></script>
@@ -67,17 +74,24 @@ const jsonLdHtml = jsonLd && JSON.stringify(jsonLd).replace(/</g, '\\u003c');
     </script>
   </head>
   <body>
-    <header class="blog-nav">
-      <div class="blog-nav__inner">
-        <a href={`${site}/`} class="blog-nav__logo" aria-label="MultaZero — Página inicial">
-          <img src={`${base}images/logomultazeroblack.png`} alt="MultaZero" />
-        </a>
-        <nav class="blog-nav__links">
-          <a class="blog-nav__link" href={`${site}/#plataforma`}>Plataforma</a>
-          <a class="blog-nav__link" href={`${site}/#resultados`}>Resultados</a>
-          <a class="blog-nav__link" href={base}>Blog</a>
-          <a class="blog-nav__cta" href={`${site}/#contato`}>Falar com representante</a>
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+      <filter id="grao" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" /><feColorMatrix type="saturate" values="0" /></filter>
+      <symbol id="arcos" viewBox="0 0 800 800"><g fill="none" stroke="#fff"><circle cx="400" cy="400" r="110" opacity=".16" /><circle cx="400" cy="400" r="190" opacity=".12" /><circle cx="400" cy="400" r="270" opacity=".1" stroke-dasharray="3 14" /><circle cx="400" cy="400" r="330" opacity=".08" /><circle cx="400" cy="400" r="396" opacity=".06" /></g></symbol>
+    </svg>
+
+    <!-- Header e rodapé iguais aos de termos/index.html (links absolutos para o site funcionarem também no astro dev) -->
+    <header class:list={['nav', { scrolled: solidNav }]} data-nav={solidNav ? undefined : '60'}>
+      <div class="nav-in">
+        <a href={`${site}/`} aria-label="MultaZero, início"><img class="l-branca" src="/site/img/logo-branco.png" alt="multazero" /><img class="l-preta" src="/site/img/logo-preto.png" alt="" /></a>
+        <nav aria-label="Principal">
+          <a href={`${site}/#como`}>Como funciona</a>
+          <a href={`${site}/#plataforma`}>Plataforma</a>
+          <a href={`${site}/#resultados`}>Resultados</a>
+          <a href={`${site}/planos/`}>Planos</a>
+          <a href={`${site}/institucional/`}>A empresa</a>
+          <a href={base}>Blog</a>
         </nav>
+        <a class="btn btn-sm" href={`${site}/#contato`}>Comece gratuitamente</a>
       </div>
     </header>
 
@@ -85,15 +99,22 @@ const jsonLdHtml = jsonLd && JSON.stringify(jsonLd).replace(/</g, '\\u003c');
       <slot />
     </main>
 
-    <footer class="blog-footer">
-      <div class="blog-footer__inner">
-        <img src={`${base}images/logomultazeroblack.png`} alt="MultaZero" />
-        <p class="blog-footer__copy">© 2026 MultaZero Tecnologia. Todos os direitos reservados.</p>
-        <div class="blog-footer__links">
-          <a href={site}>Site</a>
-          <a href="https://app.multazero.co/">Área Interna</a>
+    <footer>
+      <div class="wrap">
+        <div class="rod">
+          <div><img src="/site/img/logo-preto.png" alt="multazero" /><p>Gestão inteligente, recursos com IA e menos burocracia para frotas corporativas.</p></div>
+          <div><h4>Produto</h4><ul><li><a href={`${site}/#como`}>Como funciona</a></li><li><a href={`${site}/#plataforma`}>Plataforma</a></li><li><a href={`${site}/planos/`}>Planos</a></li></ul></div>
+          <div><h4>Empresa</h4><ul><li><a href={`${site}/institucional/`}>A empresa</a></li><li><a href={base}>Blog</a></li><li><a href="https://www.linkedin.com/company/multazerosistema">LinkedIn</a></li><li><a href="https://www.instagram.com/multazerosoftware/">Instagram</a></li></ul></div>
+          <div><h4>Contato</h4><ul><li><a href={`${site}/#contato`}>Comece gratuitamente</a></li><li><a href="mailto:multazero@multazero.co">multazero@multazero.co</a></li><li><a href="https://app.multazero.co/">Área interna</a></li></ul></div>
+        </div>
+        <div class="legal">
+          <span>© <span data-year>2026</span> MultaZero Tecnologia. Todos os direitos reservados.</span>
+          <span>MULTAZERO SOLUCOES EM TECNOLOGIA PARA FROTAS LTDA · CNPJ 65.205.605/0001-64</span>
+          <span><a href={`${site}/termos/`}>Termos de Uso</a> · <a href={`${site}/privacidade/`}>Política de Privacidade</a></span>
         </div>
       </div>
     </footer>
+
+    <script is:inline src="/site/lp.js"></script>
   </body>
 </html>

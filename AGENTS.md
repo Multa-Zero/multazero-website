@@ -12,4 +12,6 @@ O `CHANGELOG.md` é onde o time e os agentes veem o que mudou neste repositório
 
 Merge na `main` publica multazero.co em cerca de 2 minutos, pelo AWS Amplify (webhook do repositório). O workflow `.github/workflows/deploy.yml` só faz o build: os passos de S3 e CloudFront ficam pulados porque o repositório não tem os secrets da AWS.
 
-A home (`/`) não sai deste repositório desde 15/12/2026: o Amplify repassa `/` e `/lp` para a LP (`Arven-Company/multazero-lp`, na Vercel), e mudança na home se faz lá. O `index.html` da raiz fica só como versão anterior. Este repositório segue publicando o blog, `/institucional/`, `/planos/`, `/termos/`, `/privacidade/`, `robots.txt`, `sitemap.xml` e `llms.txt`.
+## Home e LP
+
+A home (`index.html`) é uma cópia da LP de campanhas (`Arven-Company/multazero-lp`, servida em multazero.co/lp pela Vercel), com três diferenças: formulário para `webhook.arvenoficial.com/webhook/foms-mz` (o mesmo do site antigo), seção do blog (preenchida no build por `scripts/inject-blog-teasers.mjs`) e links para as páginas internas. O visual de todas as páginas, inclusive o blog, vem de `public/site/site.css`; `public/site/lp.js` cuida de navbar, animações e formulário. Mudança de texto ou visual que valha para a home e para a /lp precisa ser feita nos dois repositórios.

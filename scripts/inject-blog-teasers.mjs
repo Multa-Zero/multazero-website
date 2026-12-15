@@ -39,15 +39,15 @@ function readingTime(body = []) {
 
 function cardHtml(p) {
   const cover = p.cover ? `${p.cover}?w=800&auto=format` : '/blog/sample-cover.jpg';
-  return `        <a class="blog-teaser-card" href="/blog/post/${encodeURIComponent(p.slug)}">
-          <div class="blog-teaser-card__cover" style="background-image: url('${cover}');"></div>
-          <div class="blog-teaser-card__body">
-            <span class="tag">${escapeHtml(p.tag || 'Conteúdo')}</span>
-            <h3 class="heading-5 blog-teaser-card__title">${escapeHtml(p.title)}</h3>
-            <p class="body-S text-secondary">${escapeHtml(p.excerpt || '')}</p>
-            <span class="blog-teaser-card__meta">${readingTime(p.body)}</span>
-          </div>
-        </a>`;
+  return `      <a class="post" href="/blog/post/${encodeURIComponent(p.slug)}">
+        <div class="post-capa" style="background-image: url('${cover}');"></div>
+        <div class="post-txt">
+          <span class="post-tag">${escapeHtml(p.tag || 'Conteúdo')}</span>
+          <h3>${escapeHtml(p.title)}</h3>
+          <p>${escapeHtml(p.excerpt || '')}</p>
+          <span class="post-meta">${readingTime(p.body)}</span>
+        </div>
+      </a>`;
 }
 
 let posts = [];
@@ -70,15 +70,15 @@ if (startIdx === -1 || endIdx === -1) {
 if (posts.length > 0) {
   const cards = posts.map(cardHtml).join('\n\n');
   let out =
-    html.slice(0, startIdx + START.length) + '\n' + cards + '\n        ' + html.slice(endIdx);
+    html.slice(0, startIdx + START.length) + '\n' + cards + '\n      ' + html.slice(endIdx);
 
-  // Com 1 ou 2 posts, centraliza os cards (ver .blog-teaser-grid--N no styles.css)
+  // Com 1 ou 2 posts, centraliza os cards (ver .posts--N em public/site/site.css)
   if (posts.length < 3) {
-    const gridClass = 'class="blog-teaser-grid reveal-up"';
+    const gridClass = 'class="posts rv"';
     if (!out.includes(gridClass)) {
       console.warn('[blog-teasers] grid não encontrado para centralizar — layout padrão mantido.');
     } else {
-      out = out.replace(gridClass, `class="blog-teaser-grid blog-teaser-grid--${posts.length} reveal-up"`);
+      out = out.replace(gridClass, `class="posts posts--${posts.length} rv"`);
     }
   }
 

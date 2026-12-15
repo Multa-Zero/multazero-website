@@ -40,43 +40,61 @@ const jsonLd = {
   image={image}
   type="article"
   jsonLd={jsonLd}
+  solidNav
 >
-  <article class="post blog-container">
-    <div class="reading">
-      <div class="post__eyebrow"><span class="tag-pill">{post.tag}</span></div>
-      <h1 class="post__title">{post.title}</h1>
-      <p class="post__subtitle">{post.excerpt}</p>
+  <article class="artigo">
+    <div class="wrap">
+      <header class="artigo-cab">
+        <span class="post-tag">{post.tag}</span>
+        <h1>{post.title}</h1>
+        <p class="artigo-sub">{post.excerpt}</p>
 
-      <div class="byline">
-        <div class="byline__avatar byline__avatar--initials">{post.author.initials}</div>
-        <div class="byline__meta">
-          <span class="byline__name">{post.author.name}</span>
-          <span class="byline__sub">{post.readingTime} · {post.dateLabel}</span>
+        <div class="artigo-linha">
+          <div class="byline">
+            <div class="byline__avatar">{post.author.initials}</div>
+            <div class="byline__meta">
+              <span class="byline__name">{post.author.name}</span>
+              <span class="byline__sub">{post.readingTime} · {post.dateLabel}</span>
+            </div>
+          </div>
+          <button class="btn btn-linha btn-sm" type="button" data-share data-title={post.title}>
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="18" cy="5" r="3"></circle>
+              <circle cx="6" cy="12" r="3"></circle>
+              <circle cx="18" cy="19" r="3"></circle>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+            </svg>
+            <span class="share-btn__label">Compartilhar</span>
+          </button>
         </div>
-      </div>
+      </header>
 
-      <div class="post__actions">
-        <button class="share-btn" type="button" data-share data-title={post.title}>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="18" cy="5" r="3"></circle>
-            <circle cx="6" cy="12" r="3"></circle>
-            <circle cx="18" cy="19" r="3"></circle>
-            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
-            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
-          </svg>
-          <span class="share-btn__label">Compartilhar</span>
-        </button>
-      </div>
-    </div>
+      <figure class="artigo-capa">
+        <img src={post.cover} alt={post.title} />
+      </figure>
 
-    <figure class="post__cover">
-      <img src={post.cover} alt={post.title} />
-    </figure>
+      <div class="artigo-corpo" set:html={post.bodyHtml}></div>
 
-    <div class="post__body" set:html={post.bodyHtml}></div>
+      {
+        post.tags.length > 0 && (
+          <div class="artigo-tags">
+            {post.tags.map((t) => <span class="post-tag">{t}</span>)}
+          </div>
+        )
+      }
 
-    <div class="post__tags">
-      {post.tags.map((t) => <span class="tag-pill">{t}</span>)}
+      <aside class="artigo-cta ceu" aria-label="Conheça a MultaZero">
+        <svg class="arcos" aria-hidden="true"><use href="#arcos" /></svg>
+        <div>
+          <h2>Pronto para elevar a gestão de multas da sua frota?</h2>
+          <p>Conte sobre a sua operação e comece a usar o MultaZero gratuitamente. Sem compromisso.</p>
+        </div>
+        <div class="acoes">
+          <a class="btn btn-branco" href={`${site}/#contato`}>Comece gratuitamente</a>
+          <a class="btn btn-vidro" href={`${site}/#plataforma`}>Conheça a plataforma</a>
+        </div>
+      </aside>
     </div>
   </article>
 </Base>
