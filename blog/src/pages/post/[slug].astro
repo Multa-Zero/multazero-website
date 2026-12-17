@@ -9,6 +9,20 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 
+// Chamada do fim do post: escolhida pelo assunto (slug e título) e levando à /lp, a página de campanha.
+// A primeira regra que bater vale. Não citar função que o sistema ainda não tem (ex.: alertas de prazo).
+const tema = `${post.slug} ${post.title}`.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const chamadas = [
+  { chaves: ['ipva', 'licenciamento', 'debitos'], titulo: 'Pague o IPVA e o licenciamento da frota por PIX.', texto: 'Na MultaZero você vê os débitos de cada placa e paga IPVA e licenciamento pelo próprio sistema.' },
+  { chaves: ['indicacao', 'condutor', 'cnh'], titulo: 'Indique o condutor dentro do prazo, sem planilha.', texto: 'A MultaZero mostra cada multa com o prazo de indicação e ajuda a identificar o real condutor.' },
+  { chaves: ['recurso', 'advertencia', 'stj'], titulo: 'Recurso com IA, pronto para revisar.', texto: 'Em cerca de 1 minuto a IA da MultaZero encontra as teses de defesa e monta a petição.' },
+  { chaves: ['radar', 'velocidade', 'horario', 'balanca', 'free flow', 'free-flow', 'pedagio', 'peso', 'km/h', 'km-h', 'multas'], titulo: 'Toda multa da frota num só lugar, paga com até 40% de desconto.', texto: 'A MultaZero captura as infrações por placa e CNPJ e paga com desconto antes de o prazo vencer.' },
+];
+const cta = chamadas.find((c) => c.chaves.some((k) => tema.includes(k))) ?? {
+  titulo: 'Pague até 40% menos nas multas da sua frota.',
+  texto: 'Captura das infrações, indicação de condutor, recurso com IA e pagamento com desconto em um só sistema.',
+};
+
 const site = 'https://multazero.co';
 const url = `${site}${import.meta.env.BASE_URL}post/${post.slug}/`;
 const image = new URL(post.cover, site).href;
@@ -87,12 +101,12 @@ const jsonLd = {
       <aside class="artigo-cta ceu" aria-label="Conheça a MultaZero">
         <svg class="arcos" aria-hidden="true"><use href="#arcos" /></svg>
         <div>
-          <h2>Pronto para elevar a gestão de multas da sua frota?</h2>
-          <p>Conte sobre a sua operação e comece a usar o MultaZero gratuitamente. Sem compromisso.</p>
+          <h2>{cta.titulo}</h2>
+          <p>{cta.texto}</p>
         </div>
         <div class="acoes">
-          <a class="btn btn-branco" href={`${site}/#contato`}>Comece gratuitamente</a>
-          <a class="btn btn-vidro" href={`${site}/#plataforma`}>Conheça a plataforma</a>
+          <a class="btn btn-branco" href={`${site}/lp#contato`}>Comece gratuitamente</a>
+          <a class="btn btn-vidro" href={`${site}/lp`}>Conheça a MultaZero</a>
         </div>
       </aside>
     </div>

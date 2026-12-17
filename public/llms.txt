@@ -7,24 +7,18 @@ A MultaZero (razão social MULTAZERO SOLUCOES EM TECNOLOGIA PARA FROTAS LTDA, CN
 ## O que o sistema faz
 
 - Consulta automática de infrações por placa e CNPJ, via integração oficial e-Frotas (SERPRO/SENATRAN), conectada aos órgãos autuadores do Brasil
-- Indicação de condutor com apoio de IA, com controle de prazos e alertas
+- Indicação de condutor com apoio de IA e controle de prazos
 - Recursos de multa gerados por IA em cerca de 1 minuto, com estimativa de chance de aprovação
 - Emissão de boletos com desconto de 40% ou 20% e pagamento de multas via PIX
-- Pagamento de IPVA, licenciamento e débitos do veículo (módulo Pagamentos), com liquidação via Banco do Brasil
+- Pagamento de IPVA, licenciamento e débitos do veículo, com liquidação via Banco do Brasil
 - Pipeline visual das multas em tempo real, do recebimento ao pagamento
 - Relatórios e rankings de infrações, condutores e veículos, com exportação em CSV; dashboard de ROI e mapa de calor de infrações
 - Score do condutor a partir do prontuário da CNH
 - API própria documentada para integração com ERP, telemetria e rastreamento
 
-## Resultados divulgados pela empresa
-
-- 85% de redução no tempo de processos de recurso
-- Mais de 200 mil multas gerenciadas na plataforma
-- 40% de economia média em custos com infrações
-
 ## Páginas
 
-- [Página inicial](https://multazero.co/): visão geral do sistema, recursos com IA e perguntas frequentes
+- [Página inicial](https://multazero.co/): visão geral do sistema, planos, recursos com IA e perguntas frequentes
 - [Sobre a empresa](https://multazero.co/institucional/): a empresa e o time
 - [Planos e preços](https://multazero.co/planos/): Pequenas Frotas (até 45 veículos, R$ 400,00 fixos por mês), Médias Frotas (46 a 100 veículos, R$ 7,50 por placa por mês) e Grandes Frotas (acima de 100 veículos, preço com um representante)
 - [Blog](https://multazero.co/blog/): artigos sobre gestão de multas, frotas e legislação de trânsito
