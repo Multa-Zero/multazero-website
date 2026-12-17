@@ -13,6 +13,7 @@ export default defineConfig({
         main: resolve(__dirname, 'index.html'),
         institucional: resolve(__dirname, 'institucional/index.html'),
         planos: resolve(__dirname, 'planos/index.html'),
+        transportadoras: resolve(__dirname, 'transportadoras/index.html'),
         termos: resolve(__dirname, 'termos/index.html'),
         privacidade: resolve(__dirname, 'privacidade/index.html'),
         // redirect legado: /sobre/ -> /institucional/

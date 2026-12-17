@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Gestão de multas para transportadoras | MultaZero</title>
+<meta name="description" content="Multas de todos os CNPJs da transportadora num só painel: indicação do condutor no prazo para evitar a NIC, recurso com IA e boleto com até 40% de desconto.">
+<link rel="canonical" href="https://multazero.co/transportadoras/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="MultaZero">
+<meta property="og:url" content="https://multazero.co/transportadoras/">
+<meta property="og:title" content="Gestão de multas para transportadoras | MultaZero">
+<meta property="og:description" content="Multas de todos os CNPJs da transportadora num só painel: indicação do condutor no prazo para evitar a NIC, recurso com IA e boleto com até 40% de desconto.">
+<meta property="og:image" content="https://multazero.co/truckoptmizedfinalv3.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/site/img/favicon-light.png" media="(prefers-color-scheme: light)">
+<link rel="icon" type="image/png" href="/site/img/favicon-dark.png" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="/site/mocks.css">
+<link rel="stylesheet" href="/site/site.css">
+  <!-- Google tag: container GTM-WSS9N2TZ, que envia para o Analytics G-T0CQL226PL (o mesmo da /lp) -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSS9N2TZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+  </script>
+  <!-- PostHog (projeto 791987, região US): análise de uso e gravação de sessão. Só liga em multazero.co e subdomínios, para testes locais não gastarem a cota grátis -->
+  <script>
+    !function(t,e){var o,n,p,r;e.__SV||(window.posthog && window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}p||((p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",p.onerror=function(){p=null},(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r));var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],Object.defineProperty(u,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e}}),Object.defineProperty(u.people,"toString",{configurable:!0,enumerable:!0,writable:!0,value:function(){return u.toString(1)+".people (stub)"}}),o="init capture register register_once register_for_session unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group identify setPersonProperties setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags resetGroups onFeatureFlags addFeatureFlagsHandler onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+    if (/(^|\.)multazero\.co$/.test(location.hostname)) {
+      posthog.init('phc_yrA59xyLTsR3Y8c6RrT84Z3B43kKQeos8aWzM7uX9hZX', {
+        api_host: 'https://us.i.posthog.com',
+        defaults: '2026-08-30',
+        person_profiles: 'identified_only',
+        /* link de teste de campanha (algum utm_* com "test", ex.: utm_source=teste):
+           marca o visitante como teste, e o filtro de tráfego interno do PostHog o tira dos relatórios */
+        loaded: function (ph) {
+          var p = new URLSearchParams(window.location.search);
+          var teste = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].some(function (k) {
+            return /test/i.test(p.get(k) || '');
+          });
+          if (teste) ph.setPersonProperties({ $internal_or_test_user: true });
+        },
+      });
+    }
+  </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://multazero.co/transportadoras/#webpage",
+      "url": "https://multazero.co/transportadoras/",
+      "name": "Gestão de multas para transportadoras | MultaZero",
+      "description": "Multas de todos os CNPJs da transportadora num só painel: indicação do condutor no prazo para evitar a NIC, recurso com IA e boleto com até 40% de desconto.",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://multazero.co/#website"
+      },
+      "about": {
+        "@id": "https://multazero.co/#software"
+      },
+      "publisher": {
+        "@id": "https://multazero.co/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://multazero.co/transportadoras/#breadcrumb"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Transportadoras de carga"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://multazero.co/transportadoras/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://multazero.co/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Transportadoras",
+          "item": "https://multazero.co/transportadoras/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://multazero.co/transportadoras/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual o prazo para a transportadora indicar o condutor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "30 dias corridos, contados da notificação da autuação (Lei 14.071/2020). A data limite vem impressa na notificação. No MultaZero, cada multa mostra quantos dias faltam, e o aviso chega por WhatsApp ou e-mail 7 e 2 dias antes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto custa a multa por não indicar o condutor (NIC)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O dobro do valor da multa original, cobrado da empresa. A NIC não gera pontos na CNH e não substitui a primeira multa: a transportadora paga as duas (CTB, art. 257, § 8º, com a redação da Lei 14.229/2021)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como pagar a multa com 40% de desconto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O desconto de 40% vale para quem está no Sistema de Notificação Eletrônica (SNE) e reconhece a infração, abrindo mão da defesa e do recurso daquela multa, com pagamento até o vencimento. Sem o SNE, o desconto é de 20% pagando até o vencimento. Pelo MultaZero você pede o boleto com o desconto que estiver disponível."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O MultaZero vê as multas de todas as filiais?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Cada CNPJ da empresa, matriz e filiais, entra na busca, depois que a transportadora autoriza o acesso no portal da Senatran. As multas de todos os CNPJs aparecem no mesmo painel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "E as multas da ANTT, como as de piso mínimo do frete?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ficam numa área separada, de multas administrativas, com o número do processo, o RNTRC, o valor atualizado e os prazos. Elas são cadastradas pela sua equipe, porque não aparecem no portal da Senatran."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O MultaZero garante o cancelamento da multa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Quem decide é o órgão de trânsito ou a JARI. O sistema monta a defesa com IA e controla os prazos, e a sua equipe revisa e protocola."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto custa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "R$ 400 por mês para frotas de até 45 veículos, R$ 7,50 por placa por mês de 46 a 100 veículos, e proposta com um representante acima de 100. Veja os detalhes em Planos."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+/* Tabela de infrações: texto longo alinhado à esquerda; no celular cada infração vira um bloco */
+.compara.infracoes{max-width:1080px}
+.compara.infracoes th,.compara.infracoes td{text-align:left;width:auto;vertical-align:top;line-height:1.5}
+.compara.infracoes td:first-child{width:20%;font-weight:600}
+.compara.infracoes td:not(:first-child){color:var(--mut)}
+@media (max-width:767px){
+  .compara.infracoes table,.compara.infracoes tbody{display:block;width:100%;min-width:0}
+  .compara.infracoes thead{display:none}
+  .compara.infracoes tr{display:block;padding:18px 20px;border-top:1px solid var(--line)}
+  .compara.infracoes tr:first-child{border-top:0}
+  .compara.infracoes td{display:block;border:0;padding:4px 0;width:auto!important}
+  .compara.infracoes td:first-child{font-size:16px;padding-bottom:8px}
+  .compara.infracoes td:nth-child(2)::before{content:"O que diz a lei: ";font-weight:600;color:var(--ink)}
+  .compara.infracoes td:nth-child(3)::before{content:"Como o MultaZero ajuda: ";font-weight:600;color:var(--ink)}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <filter id="grao" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6"/></symbol>
+  <symbol id="arcos" viewBox="0 0 800 800"><g fill="none" stroke="#fff"><circle cx="400" cy="400" r="110" opacity=".16"/><circle cx="400" cy="400" r="190" opacity=".12"/><circle cx="400" cy="400" r="270" opacity=".1" stroke-dasharray="3 14"/><circle cx="400" cy="400" r="330" opacity=".08"/><circle cx="400" cy="400" r="396" opacity=".06"/></g></symbol>
+</svg>
+
+<header class="nav" data-nav="60">
+  <div class="nav-in">
+    <a href="/" aria-label="MultaZero, início"><img class="l-branca" src="/site/img/logo-branco.png" alt="multazero"><img class="l-preta" src="/site/img/logo-preto.png" alt=""></a>
+    <nav aria-label="Principal">
+      <a href="#como">Como funciona</a>
+      <a href="#infracoes">Infrações</a>
+      <a href="/planos/">Planos</a>
+      <a href="/institucional/">A empresa</a>
+      <a href="/blog/">Blog</a>
+    </nav>
+    <a class="btn btn-sm" href="#contato">Comece gratuitamente</a>
+  </div>
+</header>
+
+<main id="topo">
+<section class="hero ceu">
+  <svg class="arcos" aria-hidden="true"><use href="#arcos"/></svg>
+  <div class="wrap hero-grid">
+    <div class="hero-txt">
+      <h1>Gestão de multas para transportadoras <em>sem perder prazo nem desconto.</em></h1>
+      <p>O MultaZero busca as multas de todos os CNPJs da transportadora, matriz e filiais, mostra o prazo de cada uma e deixa indicar o motorista, recorrer com IA e pedir o boleto com desconto no mesmo sistema.</p>
+      <div class="acoes">
+        <a class="btn btn-branco" href="#contato">Comece gratuitamente</a>
+        <a class="btn btn-vidro" href="/planos/">Ver planos</a>
+      </div>
+    </div>
+    <div class="shot" aria-hidden="true">
+      <div class="bal a"><i><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><b>Indicação vence em 2 dias</b><span>Excesso de peso · RLM4B21</span></div></div>
+      <div class="bal b"><i style="background:#EAF1FF;color:#0447D3"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18 9.4l-4.2 1.8L12 15.8l-1.8-4.6L6 9.4l4.2-1.8z"/></svg></i><div><b>Boleto com 40% pronto</b><span>Pago até o vencimento</span></div></div>
+      <div data-mz="app" data-view="visao"></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" id="custos" style="margin-top:56px">
+  <div class="numeros ceu rv">
+    <svg class="arcos" aria-hidden="true"><use href="#arcos"/></svg>
+    <div>
+      <h2>Três regras que decidem quanto a frota paga.</h2>
+      <p>A NIC custa o dobro da multa original e não substitui a primeira (CTB, art. 257, § 8º). O prazo de indicação conta da notificação da autuação (Lei 14.071/2020). O desconto de 40% exige estar no SNE e reconhecer a infração; sem isso, são 20% pagando até o vencimento.</p>
+    </div>
+    <div class="tri">
+      <div><strong>2x</strong><span class="r">é a multa por não indicar o condutor (NIC)</span></div>
+      <div><strong>30 dias</strong><span class="r">de prazo para indicar quem dirigia</span></div>
+      <div><strong>40%</strong><span class="r">de desconto no boleto, o máximo previsto em lei</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="como">
+  <div class="wrap">
+    <div class="cab rv">
+      <h2>Da autuação ao boleto, sem planilha e sem portal por portal.</h2>
+      <p>Uma transportadora recebe multas da PRF, do DNIT, dos DERs, dos DETRANs e das prefeituras ao mesmo tempo. O MultaZero junta tudo num painel. Clique em cada etapa para ver a tela.</p>
+    </div>
+    <div class="como rv" data-tabs>
+      <div class="etapas" role="tablist" aria-label="Etapas">
+        <button class="etapa" type="button" role="tab" data-tab><b>1</b><strong>Multas de todos os CNPJs</strong><span>Todo dia o sistema busca no portal da Senatran as multas de cada CNPJ da empresa e avisa por WhatsApp ou e-mail quando chega multa nova.</span></button>
+        <button class="etapa" type="button" role="tab" data-tab><b>2</b><strong>Indicação do motorista</strong><span>Cada multa mostra o prazo de indicação. Você escolhe o motorista e a indicação é feita pelo sistema, antes de virar NIC.</span></button>
+        <button class="etapa" type="button" role="tab" data-tab><b>3</b><strong>Recurso com IA</strong><span>A IA lê o auto de infração, aponta as teses de defesa e monta a petição para a sua equipe revisar e protocolar.</span></button>
+        <button class="etapa" type="button" role="tab" data-tab><b>4</b><strong>Boleto com desconto</strong><span>Peça o boleto com 40% ou 20% de desconto pelo sistema e acompanhe o que vence na semana e no mês.</span></button>
+      </div>
+      <div class="palco nuvem" aria-hidden="true">
+        <div data-pane data-mz="alertas"></div>
+        <div data-pane data-mz="condutor"></div>
+        <div data-pane data-mz="recurso"></div>
+        <div data-pane data-mz="boleto"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="plataforma" style="padding-top:0">
+  <div class="wrap">
+    <div class="cab rv">
+      <h2>Feito para a rotina de quem roda com caminhão.</h2>
+      <p>Multas, motoristas, IPVA e licenciamento da frota inteira, com os mesmos dados para a operação, o RH e o financeiro.</p>
+    </div>
+    <div class="bento">
+      <article class="cel c7 rv">
+        <div><h3>Onde e com quem a frota é multada</h3><p>Relatórios por rodovia federal, estado, município, órgão autuador, veículo e motorista, com mapa de calor e exportação em planilha. Dá para atacar a causa: a balança, o radar, o horário proibido.</p></div>
+        <div class="tela nuvem" aria-hidden="true"><div data-mz="relatorio"></div></div>
+      </article>
+      <article class="cel c5 rv">
+        <div><h3>Nota de cada motorista</h3><p>Uma nota de 0 a 100 por mês, calculada com as multas de cada um, para premiar quem dirige bem e conversar com quem precisa. Pontos na CNH com alerta a partir de 20.</p></div>
+        <div class="tela nuvem" aria-hidden="true"><div data-mz="score"></div></div>
+      </article>
+      <article class="cel c5 ceu rv">
+        <div><h3>Pergunte em português</h3><p>A IA responde com os dados da sua frota, sem montar relatório.</p></div>
+        <div class="tela" aria-hidden="true">
+          <div data-mz="busca"></div>
+          <div class="perg"><span>Quantas multas de excesso de peso este ano?</span><span>Qual placa mais tomou multa em novembro?</span><span>Quanto temos de boleto para pagar?</span></div>
+        </div>
+      </article>
+      <article class="cel c7 rv">
+        <div><h3>IPVA, licenciamento e documentos em dia</h3><p>Consulta e pagamento por Pix de IPVA e licenciamento, de um caminhão ou de vários de uma vez, pelo Banco do Brasil. Vencimento da CNH e do exame toxicológico de cada motorista.</p></div>
+        <div class="tela nuvem" aria-hidden="true"><div data-mz="pipeline"></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="infracoes" style="padding-top:0">
+  <div class="wrap">
+    <div class="cab rv">
+      <h2>As multas que mais pesam numa frota de caminhões.</h2>
+      <p>O que diz a lei e como o MultaZero ajuda em cada uma.</p>
+    </div>
+    <div class="compara infracoes rv">
+      <table>
+        <thead><tr><th scope="col">Infração</th><th scope="col">O que diz a lei</th><th scope="col">Como o MultaZero ajuda</th></tr></thead>
+        <tbody>
+          <tr><td><a href="/blog/post/caminhao-tem-limite-de-90-km-h-onde-nao-ha-placa/">Excesso de velocidade</a></td><td>Até 20% acima do limite é média (R$ 130,16); de 20% a 50%, grave (R$ 195,23); acima de 50%, gravíssima com multa triplicada (R$ 880,41) e suspensão da CNH (CTB, art. 218).</td><td>Mostra as rodovias e os motoristas que mais levam multa de radar e desconta da nota do motorista.</td></tr>
+          <tr><td><a href="/blog/post/a-balanca-que-pesa-o-caminhao-sem-parar-ja-multa-nas-rodovias-federais/">Excesso de peso</a></td><td>Infração média, com valor que cresce a cada 200 kg acima do limite (CTB, art. 231, V).</td><td>Separa as multas por órgão, rodovia e veículo, para achar a origem do peso errado.</td></tr>
+          <tr><td><a href="/blog/post/indicacao-de-condutor-na-frota/">Não indicar o condutor (NIC)</a></td><td>Nova multa para a empresa, no dobro da original, sem pontos na CNH. A primeira multa continua valendo (CTB, art. 257, § 8º).</td><td>Conta os dias até o fim do prazo, avisa 7 e 2 dias antes e faz a indicação pelo sistema.</td></tr>
+          <tr><td><a href="/blog/post/horario-proibido-para-caminhao-vira-multa-por-radar/">Horário ou local proibido</a></td><td>Transitar onde ou quando a regulamentação proíbe caminhão é infração média (CTB, art. 187, I).</td><td>O mapa de calor mostra os municípios onde a frota mais é multada.</td></tr>
+          <tr><td><a href="/blog/post/sem-os-tres-seguros-obrigatorios-a-transportadora-perde-o-rntrc/">Multas da ANTT</a></td><td>Piso mínimo do frete, RNTRC e vale-pedágio são multas administrativas, fora do CTB, com processo e prazos próprios.</td><td>Área própria para multas administrativas, com número do processo, RNTRC, valor atualizado e quadro de acompanhamento.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="mais rv"><a class="btn btn-linha" href="/blog/post/prazos-da-multa-na-frota-indicacao-defesa-recurso-e-desconto/">Guia dos prazos da multa na frota</a></p>
+  </div>
+</section>
+
+<section class="sec" id="duvidas" style="padding-top:0">
+  <div class="wrap">
+    <div class="cab rv">
+      <h2>Perguntas frequentes de transportadoras</h2>
+    </div>
+    <div class="faq rv">
+      <details open><summary>Qual o prazo para a transportadora indicar o condutor?</summary><p>30 dias corridos, contados da notificação da autuação (Lei 14.071/2020). A data limite vem impressa na notificação. No MultaZero, cada multa mostra quantos dias faltam, e o aviso chega por WhatsApp ou e-mail 7 e 2 dias antes.</p></details>
+      <details><summary>Quanto custa a multa por não indicar o condutor (NIC)?</summary><p>O dobro do valor da multa original, cobrado da empresa. A NIC não gera pontos na CNH e não substitui a primeira multa: a transportadora paga as duas (CTB, art. 257, § 8º, com a redação da Lei 14.229/2021).</p></details>
+      <details><summary>Como pagar a multa com 40% de desconto?</summary><p>O desconto de 40% vale para quem está no Sistema de Notificação Eletrônica (SNE) e reconhece a infração, abrindo mão da defesa e do recurso daquela multa, com pagamento até o vencimento. Sem o SNE, o desconto é de 20% pagando até o vencimento. Pelo MultaZero você pede o boleto com o desconto que estiver disponível.</p></details>
+      <details><summary>O MultaZero vê as multas de todas as filiais?</summary><p>Sim. Cada CNPJ da empresa, matriz e filiais, entra na busca, depois que a transportadora autoriza o acesso no portal da Senatran. As multas de todos os CNPJs aparecem no mesmo painel.</p></details>
+      <details><summary>E as multas da ANTT, como as de piso mínimo do frete?</summary><p>Ficam numa área separada, de multas administrativas, com o número do processo, o RNTRC, o valor atualizado e os prazos. Elas são cadastradas pela sua equipe, porque não aparecem no portal da Senatran.</p></details>
+      <details><summary>O MultaZero garante o cancelamento da multa?</summary><p>Não. Quem decide é o órgão de trânsito ou a JARI. O sistema monta a defesa com IA e controla os prazos, e a sua equipe revisa e protocola.</p></details>
+      <details><summary>Quanto custa?</summary><p>R$ 400 por mês para frotas de até 45 veículos, R$ 7,50 por placa por mês de 46 a 100 veículos, e proposta com um representante acima de 100. Veja os detalhes em <a href="/planos/">Planos</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="wrap">
+  <div class="contato ceu">
+    <svg class="arcos" aria-hidden="true"><use href="#arcos"/></svg>
+    <div class="rv">
+      <h2>Quanto a sua frota paga em multas hoje?</h2>
+      <p>Conte quantos caminhões vocês têm e quantas multas chegam por mês. A gente libera o acesso gratuito para você ver as multas da sua frota no sistema.</p>
+      <ul class="checks">
+        <li><svg class="ic"><use href="#i-check"/></svg>Teste gratuito na sua operação</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Atendimento por um especialista em frotas</li>
+        <li><svg class="ic"><use href="#i-check"/></svg>Dados confidenciais e protegidos (LGPD)</li>
+      </ul>
+    </div>
+    <form class="lead-form rv" data-lead data-endpoint="https://webhook.arvenoficial.com/webhook/foms-mz" data-geo="https://multazero-lp.vercel.app/api/geo" data-tipo="contato" data-ok-titulo="Pedido recebido" data-ok-texto="Nosso time vai entrar em contato para liberar o seu acesso gratuito.">
+      <h3>Comece gratuitamente</h3>
+      <p>Leva menos de um minuto.</p>
+      <div class="campos">
+        <label class="full">Nome completo<input name="nome" autocomplete="name" required></label>
+        <label class="full">E-mail corporativo<input name="email" type="email" autocomplete="email" required></label>
+        <label>Telefone<input name="telefone" type="tel" inputmode="tel" autocomplete="tel" maxlength="15" required></label>
+        <label>CNPJ<input name="cnpj" inputmode="numeric" maxlength="18" required></label>
+        <label>Empresa<input name="empresa" autocomplete="organization" required></label>
+        <label>Setor
+          <select name="setor" required>
+            <option value="">Selecione</option><option value="transporte-cargas" selected>Transporte de cargas</option><option value="logistica">Logística</option>
+            <option value="distribuicao">Distribuição</option><option value="locacao-veiculos">Locação de veículos</option><option value="passageiros">Transporte de passageiros</option>
+            <option value="construcao">Construção</option><option value="agronegocio">Agronegócio</option><option value="servicos">Serviços</option><option value="outro">Outro</option>
+          </select>
+        </label>
+        <label class="full">Tamanho da frota
+          <select name="frota_tamanho" required>
+            <option value="">Selecione</option><option value="1-50">1 a 50 veículos</option><option value="51-100">51 a 100 veículos</option>
+            <option value="100-500">100 a 500 veículos</option><option value="500-1000">500 a 1.000 veículos</option><option value="1000-2000">1.000 a 2.000 veículos</option>
+          </select>
+        </label>
+      </div>
+      <button class="btn btn-azul" type="submit">Comece gratuitamente</button>
+      <p class="lgpd"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.600 2.900 8.300 7 10 4.100-1.700 7-5.400 7-10V6z"/><path d="m9 12 2.200 2.200 4-4.400"/></svg>Seus dados são confidenciais e protegidos (LGPD).</p>
+    </form>
+  </div>
+</section>
+<div style="height:24px"></div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="rod">
+      <div><img src="/site/img/logo-preto.png" alt="multazero"><p>Gestão inteligente, recursos com IA e menos burocracia para frotas corporativas.</p></div>
+      <div><h4>Produto</h4><ul><li><a href="/#como">Como funciona</a></li><li><a href="/#plataforma">Plataforma</a></li><li><a href="/planos/">Planos</a></li><li><a href="/transportadoras/">Para transportadoras</a></li></ul></div>
+      <div><h4>Empresa</h4><ul><li><a href="/institucional/">A empresa</a></li><li><a href="/blog/">Blog</a></li><li><a href="https://www.linkedin.com/company/multazerosistema">LinkedIn</a></li><li><a href="https://www.instagram.com/multazerosoftware/">Instagram</a></li></ul></div>
+      <div><h4>Contato</h4><ul><li><a href="#contato">Comece gratuitamente</a></li><li><a href="mailto:multazero@multazero.co">multazero@multazero.co</a></li><li><a href="https://app.multazero.co/">Área interna</a></li></ul></div>
+    </div>
+    <div class="legal">
+      <span>© <span data-year>2026</span> MultaZero Tecnologia. Todos os direitos reservados.</span>
+      <span>MULTAZERO SOLUCOES EM TECNOLOGIA PARA FROTAS LTDA · CNPJ 65.205.605/0001-64</span>
+      <span><a href="/termos/">Termos de Uso</a> · <a href="/privacidade/">Política de Privacidade</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="/site/mocks.js"></script>
+<script src="/site/lp.js"></script>
+</body>
+</html>

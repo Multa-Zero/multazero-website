@@ -31,6 +31,7 @@ A MultaZero (razão social MULTAZERO SOLUCOES EM TECNOLOGIA PARA FROTAS LTDA, CN
 
 - [Página inicial](https://multazero.co/): visão geral do sistema, planos, recursos com IA e perguntas frequentes
 - [Sobre a empresa](https://multazero.co/institucional/): a empresa e o time
+- [Para transportadoras](https://multazero.co/transportadoras/): gestão de multas para transportadoras de carga: multas de todos os CNPJs (matriz e filiais), prazo de indicação do condutor para evitar a NIC (o dobro da multa original), boleto com 20% ou 40% de desconto, multas da ANTT e as infrações que mais pesam numa frota de caminhões
 - [Planos e preços](https://multazero.co/planos/): Pequenas Frotas (até 45 veículos, R$ 400,00 fixos por mês), Médias Frotas (46 a 100 veículos, R$ 7,50 por placa por mês) e Grandes Frotas (acima de 100 veículos, preço com um representante)
 - [Blog](https://multazero.co/blog/): artigos sobre gestão de multas, frotas e legislação de trânsito
 
