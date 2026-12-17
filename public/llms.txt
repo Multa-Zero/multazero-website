@@ -9,12 +9,18 @@ A MultaZero (razão social MULTAZERO SOLUCOES EM TECNOLOGIA PARA FROTAS LTDA, CN
 - Consulta automática de infrações por placa e CNPJ, via integração oficial e-Frotas (SERPRO/SENATRAN), conectada aos órgãos autuadores do Brasil
 - Indicação de condutor com apoio de IA e controle de prazos
 - Recursos de multa gerados por IA em cerca de 1 minuto, com estimativa de chance de aprovação
-- Emissão de boletos com desconto de 40% ou 20% e pagamento de multas via PIX
-- Pagamento de IPVA, licenciamento e débitos do veículo, com liquidação via Banco do Brasil
 - Pipeline visual das multas em tempo real, do recebimento ao pagamento
 - Relatórios e rankings de infrações, condutores e veículos, com exportação em CSV; dashboard de ROI e mapa de calor de infrações
 - Score do condutor a partir do prontuário da CNH
 - API própria documentada para integração com ERP, telemetria e rastreamento
+- Pagamentos pelo próprio sistema (detalhes abaixo)
+
+## Pagamentos
+
+- IPVA e licenciamento: consulta por placa, relatório dos vencimentos de cada mês e pagamento por PIX, de um veículo ou de vários de uma vez (em lote)
+- Débitos do veículo consolidados por placa, para a frota não ser surpreendida por vencimento
+- Multas: boleto com o desconto legal de 40% ou 20% e pagamento por PIX
+- Liquidação via Banco do Brasil, parceiro credenciado da MultaZero
 
 ## Páginas
 
