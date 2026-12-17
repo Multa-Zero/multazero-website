@@ -10,10 +10,11 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 
 // Chamada do fim do post: escolhida pelo assunto (slug e título) e levando à /lp, a página de campanha.
-// A primeira regra que bater vale. Não citar função que o sistema ainda não tem (ex.: alertas de prazo).
+// A primeira regra que bater vale. Só citar função que o sistema já tem.
 const tema = `${post.slug} ${post.title}`.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const chamadas = [
   { chaves: ['ipva', 'licenciamento', 'debitos'], titulo: 'Pague o IPVA e o licenciamento da frota por PIX.', texto: 'Na MultaZero você vê os débitos de cada placa e paga IPVA e licenciamento pelo próprio sistema.' },
+  { chaves: ['prazos', 'agenda'], titulo: 'Aviso no WhatsApp antes de o prazo vencer.', texto: 'A MultaZero avisa por WhatsApp, e-mail e no app quando chega multa nova, quando o prazo de defesa está acabando e quando o boleto vai vencer.' },
   { chaves: ['indicacao', 'condutor', 'cnh'], titulo: 'Indique o condutor dentro do prazo, sem planilha.', texto: 'A MultaZero mostra cada multa com o prazo de indicação e ajuda a identificar o real condutor.' },
   { chaves: ['recurso', 'advertencia', 'stj'], titulo: 'Recurso com IA, pronto para revisar.', texto: 'Em cerca de 1 minuto a IA da MultaZero encontra as teses de defesa e monta a petição.' },
   { chaves: ['radar', 'velocidade', 'horario', 'balanca', 'free flow', 'free-flow', 'pedagio', 'peso', 'km/h', 'km-h', 'multas'], titulo: 'Toda multa da frota num só lugar, paga com até 40% de desconto.', texto: 'A MultaZero captura as infrações por placa e CNPJ e paga com desconto antes de o prazo vencer.' },
