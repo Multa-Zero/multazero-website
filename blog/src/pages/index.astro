@@ -28,7 +28,7 @@ const gridClass = posts.length > 0 && posts.length < 3 ? `posts--${posts.length}
         {
           posts.length > 0 ? (
             posts.map((p) => (
-              <a class="post" href={`${base}post/${p.slug}`}>
+              <a class="post" href={`${base}post/${p.slug}/`}>
                 <img class="post-capa" src={p.cover} alt={p.title} loading="lazy" />
                 <div class="post-txt">
                   <span class="post-tag">{p.tag}</span>

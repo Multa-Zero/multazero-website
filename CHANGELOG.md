@@ -2,6 +2,10 @@
 
 O que mudou no site (multazero.co e /blog), da mudança mais nova para a mais antiga. Regras e como publicar em `AGENTS.md`.
 
+## 2026-12-17
+- SEO: título da home com "gestão de multas para frotas"; links internos do blog já na versão com barra (a sem barra redireciona com 301 e o canonical aponta para a com barra); `llms.txt` sem alertas de prazo, sem módulo Pagamentos e sem números sem fonte.
+- Fim de cada post com uma chamada ligada ao assunto (IPVA e licenciamento por PIX, indicação de condutor, recurso com IA ou multas com desconto), levando para a /lp.
+
 ## 2026-12-15
 - Formulários da home, /institucional/ e /planos/ voltam a ter CNPJ (com máscara) e Setor, com os mesmos nomes e opções do formulário antigo.
 - Planos (home e /planos/): faixa de veículos, botão e lista de benefícios na mesma altura nos 3 cards.

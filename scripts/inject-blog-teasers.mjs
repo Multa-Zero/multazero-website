@@ -39,7 +39,7 @@ function readingTime(body = []) {
 
 function cardHtml(p) {
   const cover = p.cover ? `${p.cover}?w=800&auto=format` : '/blog/sample-cover.jpg';
-  return `      <a class="post" href="/blog/post/${encodeURIComponent(p.slug)}">
+  return `      <a class="post" href="/blog/post/${encodeURIComponent(p.slug)}/">
         <div class="post-capa" style="background-image: url('${cover}');"></div>
         <div class="post-txt">
           <span class="post-tag">${escapeHtml(p.tag || 'Conteúdo')}</span>
