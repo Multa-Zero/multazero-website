@@ -3,7 +3,7 @@
 O que mudou no site (multazero.co e /blog), da mudança mais nova para a mais antiga. Regras e como publicar em `AGENTS.md`.
 
 ## 2026-12-17
-- Home: a descrição da página (`description` e `og:description`) deixa de dizer "Pague até 40% menos" e passa a "boletos com até 40% de desconto"; o número "40% de economia média em custos com infrações", que não tinha fonte, vira "40% de desconto no boleto, o máximo previsto em lei" na home e em /institucional/.
+- Home: a descrição da página (`description` e `og:description`) deixa de dizer "Pague até 40% menos" e passa a "boletos com até 40% de desconto"; o número "40% de economia média em custos com infrações", que não tinha fonte, vira "40% de desconto no boleto, o máximo previsto em lei" na home e em /institucional/. [#16](https://github.com/Multa-Zero/multazero-website/pull/16)
 - `llms.txt` volta a citar os avisos de prazo (WhatsApp, e-mail e sino: multa nova, prazo de defesa, boleto perto do vencimento, multa atribuída) e passa a citar a fila "Precisa de você", o resumo semanal, o relatório mensal em PDF, o extrato do condutor, as metas e os papéis de acesso. Posts sobre prazos ganham a chamada dos avisos.
 - Título da home sem "pague até 40% menos" ("MultaZero | Gestão de multas para frotas"); chamada padrão do fim dos posts sem o 40%; `llms.txt` com uma seção de Pagamentos (IPVA e licenciamento por PIX, um ou vários veículos, débitos por placa, multas com desconto, Banco do Brasil).
 - SEO: título da home com "gestão de multas para frotas"; links internos do blog já na versão com barra (a sem barra redireciona com 301 e o canonical aponta para a com barra); `llms.txt` sem alertas de prazo, sem módulo Pagamentos e sem números sem fonte.
