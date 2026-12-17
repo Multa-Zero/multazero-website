@@ -8,10 +8,15 @@ A MultaZero (razão social MULTAZERO SOLUCOES EM TECNOLOGIA PARA FROTAS LTDA, CN
 
 - Consulta automática de infrações por placa e CNPJ, via integração oficial e-Frotas (SERPRO/SENATRAN), conectada aos órgãos autuadores do Brasil
 - Indicação de condutor com apoio de IA e controle de prazos
+- Avisos de prazo por WhatsApp, e-mail e no sino do app: multa nova, prazo de defesa acabando, boleto perto do vencimento e multa atribuída a alguém do time
+- Fila "Precisa de você", com o que vence primeiro, e resumo semanal por WhatsApp ou e-mail
+- Relatório mensal da frota em PDF por e-mail
 - Recursos de multa gerados por IA em cerca de 1 minuto, com estimativa de chance de aprovação
 - Pipeline visual das multas em tempo real, do recebimento ao pagamento
 - Relatórios e rankings de infrações, condutores e veículos, com exportação em CSV; dashboard de ROI e mapa de calor de infrações
 - Score do condutor a partir do prontuário da CNH
+- Extrato de multas por condutor e metas da frota
+- Papéis de acesso por pessoa: administrador, financeiro, segurança e RH, e leitura
 - API própria documentada para integração com ERP, telemetria e rastreamento
 - Pagamentos pelo próprio sistema (detalhes abaixo)
 
